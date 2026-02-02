@@ -1,0 +1,14 @@
+# Virtual environment
+venv/
+myenv/
+
+# Django
+db.sqlite3
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+
+# OS
+.DS_Store

@@ -1,0 +1,25 @@
+<table border="1" cellpadding="8">
+    <tr>
+        <th>Date</th>
+        <th>Category</th>
+        <th>Amount</th>
+        <th>Description</th>
+        <th>Action</th>
+    </tr>
+
+    {% for expense in expenses %}
+    <tr>
+        <td>{{ expense.date }}</td>
+        <td>{{ expense.category }}</td>
+        <td>{{ expense.amount }}</td>
+        <td>{{ expense.description }}</td>
+        <td>
+            <a href="/expenses/delete/{{ expense.id }}/">Delete</a>
+        </td>
+    </tr>
+    {% empty %}
+    <tr>
+        <td colspan="5">No expenses found</td>
+    </tr>
+    {% endfor %}
+</table>
